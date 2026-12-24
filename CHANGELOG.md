@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fixed: the Read aloud and voice buttons could show twice after the text under them changed
+
 ## 1.0.0 – 2026-12-14
 
 First release of InfoDost, the upgrade of MCP Wikipedia Agent (Flask, v2.0).

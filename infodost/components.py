@@ -23,8 +23,10 @@ _CSS = """
 _SPEECH_JS = """
 export default function(component) {
   const { data, setTriggerValue, parentElement } = component;
+  parentElement.querySelectorAll('div.id-speech').forEach(e => e.remove());
   const d = data || {};
   const root = document.createElement('div');
+  root.className = 'id-speech';
   const btn = document.createElement('button');
   btn.type = 'button'; btn.className = 'id-btn'; btn.textContent = d.start || 'Start';
   const out = document.createElement('div'); out.className = 'id-live';
@@ -59,6 +61,7 @@ export default function(component) {
 _SPEAK_JS = """
 export default function(component) {
   const { data, parentElement } = component;
+  parentElement.querySelectorAll('button.id-btn').forEach(e => e.remove());
   const d = data || {};
   const btn = document.createElement('button');
   btn.type = 'button'; btn.className = 'id-btn'; btn.textContent = d.label || 'Read aloud';
