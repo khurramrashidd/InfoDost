@@ -130,7 +130,7 @@ in 13 languages, so students and self-learners can study for free, in the langua
 Wikipedia in 10 Indian languages, reads articles aloud for people who prefer listening, and shows each language's
 own articles (written by native editors) before any machine translation.
 
-**SDG 9 – Industry, Innovation and Infrastructure.** An open-source MCP server and a no-key AI chain show how a small
+**SDG 9 – Industry, Innovation and Infrastructure.** An MCP server and a no-key AI chain show how a small
 team can build reliable AI tools on free infrastructure, and let other developers plug Wikipedia into their agents.
 
 ---
@@ -251,3 +251,8 @@ Wikipedia and, for AI answers, to the free AI service that answers them.
 Made by [Khurram Rashid](https://github.com/khurramrashidd) · [Ibtidaa Tech](https://ibtidaatech.com) ·
 ibtidaatech@gmail.com · [LinkedIn](https://www.linkedin.com/company/ibtidaatech/) ·
 [YouTube](https://www.youtube.com/@IbtidaaTech) · [Instagram](https://www.instagram.com/ibtidaatech/)
+
+## Licence
+
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).

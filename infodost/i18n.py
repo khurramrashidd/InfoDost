@@ -230,9 +230,9 @@ S: dict[str, dict[str, str]] = {
                     "with read-aloud and articles from each language's own editors.",
               "hi": "लक्ष्य 16.10 सूचना तक सार्वजनिक पहुँच है। InfoDost 10 भारतीय भाषाओं में विकिपीडिया खोलता है, "
                     "सुनने की सुविधा और हर भाषा के अपने संपादकों के लेखों के साथ।"},
-    "sdg9": {"en": "An open-source MCP server and a no-key AI chain show how small teams can build reliable AI "
+    "sdg9": {"en": "An MCP server and a no-key AI chain show how small teams can build reliable AI "
                    "tools on free infrastructure.",
-             "hi": "ओपन-सोर्स MCP सर्वर और बिना key वाली AI श्रृंखला दिखाती है कि छोटी टीमें मुफ़्त ढाँचे पर भरोसेमंद "
+             "hi": "MCP सर्वर और बिना key वाली AI श्रृंखला दिखाती है कि छोटी टीमें मुफ़्त ढाँचे पर भरोसेमंद "
                    "AI टूल कैसे बना सकती हैं।"},
     "company": {"en": "About Ibtidaa Tech", "hi": "Ibtidaa Tech के बारे में"},
     "company_text": {
